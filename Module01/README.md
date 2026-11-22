@@ -4,6 +4,7 @@
 
 - [Task 1: Course and CBL/PBL overview](#task-1)
 - [Task 2: GitHub portfolio setup](#task-2)
+- [Team](#team)
 - [Task 3: Install the toolchain with uv](#task-3)
 - [Task 4: Meet the SQLite shell](#task-4)
 - [Task 5: Play SQL Island](#task-5)
@@ -43,6 +44,7 @@ Explain how this class works — the CBL/PBL philosophy, the portfolio-based pro
 ### LG2 — `<GitHub portfolio>`
 
 Set up your personal GitHub portfolio from the course template, with a clean first commit and a .gitignore that keeps databases and secrets out of Git.
+<a id="team"></a>
 ## TEAM ##
 Sara el hazmiri -https://github.com/selhazmiri
 
