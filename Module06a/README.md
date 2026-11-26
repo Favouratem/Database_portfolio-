@@ -28,7 +28,7 @@ By the end of this module, I can:
 
 ## Dataset setup
 
-Module 6a uses the [Module 5](../Module05/README.md) `report_jobpart` table as
+Module 6a uses the [Module 5](../Module05/Read.MD) `report_jobpart` table as
 its source of truth. `prepare.py` copies that 200,000-row report across ten
 91-day periods to create a reproducible 2,000,000-row history in
 `history.db`.
@@ -116,3 +116,4 @@ DuckDB. Details and refresh outputs are in
 - [ ] [Operations recommendation](./recommendation.md)
 - [ ] [DuckDB notes](./duckdb-notes.md)
 - [ ] [Reflection](../Reflections/ref06.md)
+- [ ] [Next: Module 6b — Polyglot Persistence](../Module06b/README.md)

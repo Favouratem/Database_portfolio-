@@ -14,7 +14,7 @@ The trigger timing and access-control distinctions were difficult at first. The 
 
 ## Exploration and show stoppers
 
-I tested an alarm trigger as both `BEFORE` and `AFTER`, including whether the inserted reading was already visible. I also tested SQLite read-only modes and a Windows file read-only attribute. There was no implementation blocker, but the POSIX permission commands could not be run directly in this Windows environment.
+I tested an alarm trigger as both `BEFORE` and `AFTER`, including whether the inserted reading wa+ already visible. I also tested SQLite read-only modes and a Windows file read-only attribute. There was no implementation blocker, but the POSIX permission commands could not be run directly in this Windows environment.
 
 ## Interaction with peers and instructors
 
