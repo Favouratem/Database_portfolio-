@@ -3,9 +3,9 @@
 >
 
 
-Author: FAVOUR ATEM 
+Author:˟˟ FAVOUR ATEM ˟˟
 
-My partner is <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
+My partner is <replace these pointy brackets with their full name>, [portfolio link]([https://github.com/partner/iot-portfolio](https://github.com/Favouratem/Database_portfolio-/blob/main/README.md))
 
 In my team for the final project, I also had the following members:
 - <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
