@@ -2,19 +2,25 @@
 
 Author: <ATEM FAVOUR>
 
-My partner is <replace these pointy brackets with their full name>, 
-## TEAM ##
+My partners are;
 Sara el hazmiri -https://github.com/selhazmiri
+
 louay -https://github.com/louayXO
+
 Favour Atem -https://github.com/Favouratem
+
 John Manu Opoku-https://github.com/natureblackmore-20/Database_Protfolio
 
+
 In my team for the final project, I also had the following members:
-## TEAM ##
 Sara el hazmiri -https://github.com/selhazmiri
+
 louay -https://github.com/louayXO
+
 Favour Atem -https://github.com/Favouratem
+
 John Manu Opoku-https://github.com/natureblackmore-20/Database_Protfolio
+
 
 Our team final project repository is [here](https://github.com/somewhere/final-iot-project)
 My personal profile and expectations, you can find [here](Module01/README.md#task-personal-profile).
