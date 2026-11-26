@@ -1,18 +1,22 @@
 # Personal Portfolio for Database Class HSBI university
 
->
+Author: <ATEM FAVOUR>
 
-
-Author:˟˟ FAVOUR ATEM ˟˟
-
-My partner is <replace these pointy brackets with their full name>, [portfolio link]([https://github.com/partner/iot-portfolio](https://github.com/Favouratem/Database_portfolio-/blob/main/README.md))
+My partner is <replace these pointy brackets with their full name>, 
+## TEAM ##
+Sara el hazmiri -https://github.com/selhazmiri
+louay -https://github.com/louayXO
+Favour Atem -https://github.com/Favouratem
+John Manu Opoku-https://github.com/natureblackmore-20/Database_Protfolio
 
 In my team for the final project, I also had the following members:
-- <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
-- <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
+## TEAM ##
+Sara el hazmiri -https://github.com/selhazmiri
+louay -https://github.com/louayXO
+Favour Atem -https://github.com/Favouratem
+John Manu Opoku-https://github.com/natureblackmore-20/Database_Protfolio
 
 Our team final project repository is [here](https://github.com/somewhere/final-iot-project)
-
 My personal profile and expectations, you can find [here](Module01/README.md#task-personal-profile).
 
 ## Table of Contents
