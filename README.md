@@ -1,19 +1,7 @@
 # Personal Portfolio for the IoT/MCU class <at university/school>
 
 > When you start editing this file, remove this description.
->
-> Use this repository as a **template** (do not fork it).
-> Everything that you do for this class should be documented here
-> as well as include documented links for the work of your peers.
-> This is an artifact that you can come back to any time later to
-> connect and remember this class. It might even come in handy for
-> a job application where projects are more important than grades. 
-> Make this portfolio **public** (or at least readable by your instructor) and share it with your peers
-> (initially you will have a partner, later several team or group-mates).
-> You will mainly document your own work in this git repository.
-> If you work on a module in a team and distribute several tasks among your peers,
-> just link to your peer's task into their github repository. When linking, describe
-> in one sentence what you understood that your peer did in this task.
+
 > Your peers should respectively link back to you, so that for each one
 > there is a full module description that can be assessed individually.
 > 
