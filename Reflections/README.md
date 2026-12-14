@@ -1,11 +1,11 @@
-Here are all the reflections — one per teaching block or session, as your syllabus specifies.
-Make sure you plan some time on the day of the session
-to remember interesting points of the session.
+# Reflections
 
-They will be named `ref01.md` to `refNN.md`.
-
-Use the [reflection template](TEMPLATE.md): copy it to a new `refNN.md`
-and answer the prompts there. The template includes the **AI-verification** question.
-
-`ref01.md` spells the prompts out as a worked example; the other reflection files
-can simply link back to the template and contain your answers.
+| Reflection | Description |
+| --- | --- |
+| [ref01](ref01.md) | Reflects on choosing a database for a workload, setting up a local toolchain, and validating telemetry queries. |
+| [ref02](ref02.md) | Covers reconstructing an ER model from legacy data, enforcing data contracts, and checking relationships and integrity. |
+| [ref03](ref03.md) | Discusses translating requirements into SQL, inspecting query plans, benchmarking indexes, and using parameterized queries. |
+| [ref04](ref04.md) | Reviews database constraints, reliable ingestion, trigger behavior, and read-only access in SQLite. |
+| [ref05](ref05.md) | Explores normalization, data anomalies, measured reporting performance, and refresh strategies for denormalized data. |
+| [ref06](ref06.md) | Reflects on Module 6a: comparing SQLite and DuckDB and refreshing analytical data from Parquet. |
+| [ref06b](ref06b.md) | Reflects on Module 6b: choosing storage by workload, including JSON indexing, concurrency, and key-value lookups. |
